@@ -152,7 +152,7 @@ function dossierRefusals(dir: string, root: 'game' | 'app', caps: DossierCaps): 
         closeSync(fd);
       }
       if (!head.equals(png) && !(head[0] === 0xff && head[1] === 0xd8 && head[2] === 0xff)) {
-        found.push(`dossier: screenshots/${name} is neither a PNG nor a JPEG (screenshots/ holds only the images: keep a file such as shots.json beside it)`);
+        found.push(`dossier: screenshots/${name} is neither a PNG nor a JPEG (${n(bytes)} bytes; screenshots/ holds only the images: keep a file such as shots.json beside it)`);
       }
     }
   }
